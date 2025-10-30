@@ -1,0 +1,8 @@
+Source,Destination,Protocol,Level_Source,Level_Dest
+HMI-01,PLC-01,Modbus,L2,L1
+Historian,ERP-Server,OPC-UA,L3,L4
+Engineering-WS,PLC-01,SSH,L3,L1
+Laptop,HMI-01,RDP,L4,L2
+Sensor-01,PLC-01,Serial,L0,L1
+SCADA,Engineering-WS,HTTPS,L3,L3
+Vendor-Remote,PLC-01,Modbus,L5,L1
